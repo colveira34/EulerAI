@@ -1,0 +1,6 @@
+{
+  "name": "Euler AI: Tutor de Matemática",
+  "description": "Una plataforma tecnológica para interactuar con un tutor experto en matemáticas impulsado por inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
